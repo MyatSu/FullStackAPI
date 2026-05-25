@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "nLCDdeDp1jk=",
+  "success": true,
+  "projectFilePath": "/Users/myatsusuaung/Documents/Workspace/CSharp/FullStackAPI/GetwayAPI/GetwayAPI.csproj",
+  "expectedPackageFiles": [
+    "/Users/myatsusuaung/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/Users/myatsusuaung/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512",
+    "/Users/myatsusuaung/.nuget/packages/microsoft.netcore.app.ref/9.0.16/microsoft.netcore.app.ref.9.0.16.nupkg.sha512",
+    "/Users/myatsusuaung/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.16/microsoft.aspnetcore.app.ref.9.0.16.nupkg.sha512",
+    "/Users/myatsusuaung/.nuget/packages/microsoft.netcore.app.host.osx-arm64/9.0.16/microsoft.netcore.app.host.osx-arm64.9.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

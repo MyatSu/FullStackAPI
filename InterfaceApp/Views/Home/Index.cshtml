@@ -1,0 +1,24 @@
+﻿<form method="post">
+    <input name="firstName" placeholder="First Name" />
+    <button type="submit">Send</button>
+</form>
+
+<hr />
+
+@if (ViewBag.Result.ValueKind == System.Text.Json.JsonValueKind.Array)
+{
+    <table border="1">
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+        </tr>
+
+        @foreach (var p in ViewBag.Result.EnumerateArray())
+        {
+            <tr>
+                <td>@p.GetProperty("firstName")</td>
+                <td>@p.GetProperty("lastName")</td>
+            </tr>
+        }
+    </table>
+}
